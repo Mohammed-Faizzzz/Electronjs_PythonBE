@@ -1,0 +1,6 @@
+backend
+backend.spec
+
+fe/dist
+fe/node_modules
+fe/package-lock.json
